@@ -158,10 +158,10 @@ export const siloData: Record<string, SiloData> = {
     andar: '2 Andar · Studio Livel',
     cor: 'gold',
     overline: '2 Andar · Pilates · Studio Livel',
-    heroIntroShort: 'Mobilidade, postura e ativação profunda em equipamentos Reformer, Cadillac e Chair. Sessões de 50 minutos com até 6 alunos por professor.',
+    heroIntroShort: 'Mobilidade, postura e ativação profunda em equipamentos Reformer, Cadillac e Chair. Sessões de 50 minutos com no máximo 3 alunos por horário.',
     stats: [
       { num: '50min', label: 'Por sessão' },
-      { num: '6', label: 'Alunos max' },
+      { num: '3', label: 'Alunos max' },
       { num: '12', label: 'Bairros atendidos' },
       { num: '4.9', label: 'Google (782 aval.)' },
     ],
