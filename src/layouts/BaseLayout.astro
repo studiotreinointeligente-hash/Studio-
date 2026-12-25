@@ -17,6 +17,7 @@ interface Props {
   isYMYL?: boolean;
   noindex?: boolean;
   hideCta?: boolean;
+  pilates?: boolean;
 }
 
 const {
@@ -31,6 +32,7 @@ const {
   isYMYL = false,
   noindex = false,
   hideCta = false,
+  pilates = false,
 } = Astro.props;
 
 const siteUrl = 'https://www.studiotreinointeligente.com.br';
@@ -146,9 +148,9 @@ const fullOg  = ogImage.startsWith('http') ? ogImage : `${siteUrl}${ogImage}`;
   <main id="main-content" tabindex="-1">
     <slot />
   </main>
-  {!hideCta && <PreFooterCTA />}
-  <Footer />
-  <WhatsAppWidget />
+  {!hideCta && <PreFooterCTA pilates={pilates} />}
+  <Footer pilates={pilates} />
+  <WhatsAppWidget pilates={pilates} />
 </body>
 </html>
 

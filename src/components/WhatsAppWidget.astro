@@ -1,5 +1,7 @@
 ---
-const WA_NUMBER = '5531991070392';
+interface Props { pilates?: boolean }
+const { pilates = false } = Astro.props;
+const WA_NUMBER = pilates ? '5531975135459' : '5531991070392';
 const WA_MSG    = encodeURIComponent('Olá! Gostaria de agendar minha aula-avaliação gratuita no Studio Livel.');
 const WA_HREF   = `https://wa.me/${WA_NUMBER}?text=${WA_MSG}`;
 ---

@@ -1,4 +1,6 @@
 ---
+interface Props { pilates?: boolean }
+const { pilates = false } = Astro.props;
 ---
 <footer class="site-footer" aria-label="Rodape">
   <div class="footer-top">
@@ -17,7 +19,7 @@
             />
           </a>
         </div>
-        <p class="footer-desc">Casa especializada em treino acompanhado no Prado, Belo Horizonte. Pilates, Musculação, Funcional, Yoga e Krav Magá. Turmas de até 6 alunos por instrutor.</p>
+        <p class="footer-desc">Casa especializada em treino acompanhado no Prado, Belo Horizonte. Pilates, Musculação, Funcional, Yoga e Krav Magá. {pilates ? 'Pilates: máximo 3 alunos por horário.' : 'Turmas de até 6 alunos por instrutor.'}</p>
         <div class="footer-seals" aria-label="Parceiros">
           <img src="/images/selos/wellhub-magenta.png" alt="Wellhub parceiro" width="72" height="22" loading="lazy" decoding="async" />
           <img src="/images/selos/totalpass-white.svg" alt="TotalPass parceiro" width="72" height="22" loading="lazy" decoding="async" />
