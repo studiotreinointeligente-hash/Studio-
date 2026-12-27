@@ -102,7 +102,7 @@ const modalidades = [
 
 <BaseLayout
   title="Studio Livel Treino Inteligente | Prado, Belo Horizonte"
-  description="Studio Livel Treino Inteligente: casa especializada em treino acompanhado desde 1986 no Prado, BH. Pilates, Musculação, Funcional, Yoga e Krav Maga. Turmas de até 6 alunos por instrutor (3 no Pilates)."
+  description="Studio Livel Treino Inteligente: casa especializada em treino acompanhado desde 1986 no Prado, BH. Pilates, Musculação, Funcional, Yoga e Krav Maga. Turmas de até 6 alunos por instrutor (3 por horário no Pilates)."
   canonical="https://www.studiotreinointeligente.com.br/"
   schema={schema}
   andar="roxo"
@@ -137,7 +137,7 @@ const modalidades = [
 
       <div class="home-hero__stats">
         <div class="home-hero__stat"><span class="home-stat-n">38+</span><span class="home-stat-l">Anos de operação</span></div>
-        <div class="home-hero__stat"><span class="home-stat-n">6</span><span class="home-stat-l">Alunos por instrutor</span></div>
+        <div class="home-hero__stat"><span class="home-stat-n">6</span><span class="home-stat-l home-stat-l--max">Máx. de alunos por instrutor (3 por horário no Pilates)</span></div>
         <div class="home-hero__stat"><span class="home-stat-n">5</span><span class="home-stat-l">Modalidades</span></div>
         <div class="home-hero__stat"><span class="home-stat-n">4.8</span><span class="home-stat-l">No Google (201 avaliações)</span></div>
       </div>
@@ -289,6 +289,7 @@ const modalidades = [
 .home-hero__stat { display: flex; flex-direction: column; gap: 3px; }
 .home-stat-n { font-family: var(--font-display); font-size: 32px; font-weight: 900; color: #F0EDE8; line-height: 1; }
 .home-stat-l { font-size: 12px; color: rgba(240,237,232,.40); letter-spacing: .04em; }
+.home-stat-l--max { max-width: 150px; line-height: 1.35; }
 
 /* ── Sobre ──────────────────────────────────────── */
 .home-sobre { background: #fff; padding: 80px 0; }
