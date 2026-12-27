@@ -102,7 +102,7 @@ const modalidades = [
 
 <BaseLayout
   title="Studio Livel Treino Inteligente | Prado, Belo Horizonte"
-  description="Studio Livel Treino Inteligente: casa especializada em treino acompanhado desde 1986 no Prado, BH. Pilates, Musculação, Funcional, Yoga e Krav Maga. Turmas de 6 alunos."
+  description="Studio Livel Treino Inteligente: casa especializada em treino acompanhado desde 1986 no Prado, BH. Pilates, Musculação, Funcional, Yoga e Krav Maga. Turmas de até 6 alunos por instrutor (3 por horário no Pilates)."
   canonical="https://www.studiotreinointeligente.com.br/"
   schema={schema}
   andar="roxo"
@@ -128,7 +128,7 @@ const modalidades = [
         Studio Livel<br />
         <em>Treino Inteligente.</em>
       </h1>
-      <p class="home-hero__sub">Casa especializada em treino acompanhado. Cinco modalidades. Turmas de até 6 alunos por instrutor. Método Livel com ciclos de 3 semanas.</p>
+      <p class="home-hero__sub">Casa especializada em treino acompanhado. Cinco modalidades. Turmas de até 6 alunos por instrutor (no Pilates, no máximo 3 alunos por horário). Método Livel com ciclos de 3 semanas.</p>
 
       <div class="home-hero__btns">
         <a href="https://wa.me/5531991070392?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20minha%20aula-avalia%C3%A7%C3%A3o%20gratuita%20no%20Studio%20Livel." class="btn btn--roxo btn--lg" target="_blank" rel="noopener noreferrer">Agendar pelo WhatsApp</a>
@@ -137,7 +137,7 @@ const modalidades = [
 
       <div class="home-hero__stats">
         <div class="home-hero__stat"><span class="home-stat-n">38+</span><span class="home-stat-l">Anos de operação</span></div>
-        <div class="home-hero__stat"><span class="home-stat-n">6</span><span class="home-stat-l">Alunos por instrutor</span></div>
+        <div class="home-hero__stat"><span class="home-stat-n">6</span><span class="home-stat-l home-stat-l--max">Máx. de alunos por instrutor (3 por horário no Pilates)</span></div>
         <div class="home-hero__stat"><span class="home-stat-n">5</span><span class="home-stat-l">Modalidades</span></div>
         <div class="home-hero__stat"><span class="home-stat-n">4.8</span><span class="home-stat-l">No Google (201 avaliações)</span></div>
       </div>
@@ -153,7 +153,7 @@ const modalidades = [
         <p class="sec-kicker">O Estúdio</p>
         <h2 id="sobre-heading" class="sec-h2">38 anos no <em>mesmo endereço.</em></h2>
 
-<p class="sec-p">Fundado em 1986 no bairro do Prado, o Studio Livel Treino Inteligente é uma casa especializada em treino acompanhado. Não é uma academia de volume: é um estúdio com método próprio, educadores físicos formados e turmas que nunca ultrapassam 6 alunos por instrutor.</p>
+<p class="sec-p">Fundado em 1986 no bairro do Prado, o Studio Livel Treino Inteligente é uma casa especializada em treino acompanhado. Não é uma academia de volume: é um estúdio com método próprio, educadores físicos formados e turmas que nunca ultrapassam 6 alunos por instrutor (3 por horário no Pilates).</p>
         <p class="sec-p">O Método Livel, formalizado em 2016 pela segunda geração da família, organiza a progressão em ciclos de 3 semanas com reavaliação obrigatória ao final de cada mesociclo. A validação científica pelo American College of Sports Medicine (ACSM) está em andamento para publicação em 2026.</p>
         <div class="home-sobre__links">
           <a href="/quem-somos/" class="link-arrow">Conhecer a história completa</a>
@@ -289,6 +289,7 @@ const modalidades = [
 .home-hero__stat { display: flex; flex-direction: column; gap: 3px; }
 .home-stat-n { font-family: var(--font-display); font-size: 32px; font-weight: 900; color: #F0EDE8; line-height: 1; }
 .home-stat-l { font-size: 12px; color: rgba(240,237,232,.40); letter-spacing: .04em; }
+.home-stat-l--max { max-width: 150px; line-height: 1.35; }
 
 /* ── Sobre ──────────────────────────────────────── */
 .home-sobre { background: #fff; padding: 80px 0; }
